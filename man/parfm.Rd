@@ -23,12 +23,12 @@ parfm(formula, cluster = NULL, strata = NULL, data,
   \item{formula}{A \code{\link{formula}} object, with the response on the left of a ~
 operator,
 and the terms on the right.
-    The response must be a survival object as returned by the \code{\link{Surv}()}
+    The response must be a survival object as returned by the \code{\link[survival:Surv]{Surv}}
 function.
     The status indicator 'event' in the Surv object must be 0=alive, 1=dead.}
   \item{cluster}{The name of a cluster variable in data.}
   \item{strata}{The name of a strata variable in data.}
-  \item{data}{A \code{\link{data.frame}} in which to interpret the variables named in
+  \item{data}{A \code{data.frame} in which to interpret the variables named in
 the formula.}
   \item{inip}{The vector of initial values.
     First components are for the baseline hazard parameters according to
@@ -45,9 +45,9 @@ in 'formula'.}
   \item{frailty}{
     The Frailty distribution.
     One of: \code{none}, \code{gamma}, \code{ingau}, \code{possta} or \code{lognormal}.}
-  \item{method}{The optimisation method from the function \code{\link{optimx}()}.}
-  \item{maxit}{Maximum number of iterations (see \code{\link{optimx}()}).}
-  \item{Fparscale}{the scaling value for the frailty parameter in \code{\link{optimx}()}. 
+  \item{method}{The optimisation method from the function \code{\link[optimx]{optimx}}.}
+  \item{maxit}{Maximum number of iterations (see \code{\link[optimx]{optimx}}).}
+  \item{Fparscale}{the scaling value for the frailty parameter in \code{\link[optimx]{optimx}}. 
     Optimisation is performed on Fpar/Fparscale.}
   \item{showtime}{Show the execution time?}
   \item{correct}{A correction factor that does not change the marginal

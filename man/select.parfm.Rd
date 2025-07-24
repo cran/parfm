@@ -17,7 +17,7 @@ select.parfm(formula, cluster=NULL, strata=NULL, data, inip=NULL, iniFpar=NULL,
 
 \arguments{
   \item{formula}{A \code{\link{formula}} object, with the response on the left of a ~ operator, and the terms on the right.
-    The response must be a survival object as returned by the \code{\link{Surv}} function.}
+    The response must be a survival object as returned by the \code{\link[survival:Surv]{Surv}} function.}
   \item{cluster}{The name of a cluster variable in data.}
   \item{strata}{The name of a strata variable in data.}
   \item{data}{A \code{\link{data.frame}} in which to interpret the variables named in the formula.}

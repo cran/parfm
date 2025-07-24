@@ -1,7 +1,7 @@
 Package: parfm
 Type: Package
 Title: Parametric Frailty Models
-Version: 2.7.7
+Version: 2.7.8
 Authors@R: c(person("Federico", "Rotolo", role = c("aut", "cre"),
                      email = "federico.rotolo@sanofi.com"),
               person("Marco", "Munda", role = "aut"),
@@ -22,6 +22,6 @@ Author: Federico Rotolo [aut, cre],
   Marco Munda [aut],
   Andrea Callegaro [ctb]
 Maintainer: Federico Rotolo <federico.rotolo@sanofi.com>
-Packaged: 2023-01-17 14:28:01 UTC; E0492269
+Packaged: 2025-07-24 09:57:01 UTC; e0492269
 Repository: CRAN
-Date/Publication: 2023-01-17 22:40:02 UTC
+Date/Publication: 2025-07-24 14:50:02 UTC
